@@ -1,0 +1,5 @@
+[tools]
+"dotnet:fantomas" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['fantomas']['version'] }}"
+"dotnet:husky" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['husky']['version'] }}"
+"dotnet:fixie.console" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['fixie.console']['version'] }}"
+"dotnet:easybuild.commitlinter" = "{{ read_json(path='.config/dotnet-tools.json')['tools']['easybuild.commitlinter']['version'] }}"
